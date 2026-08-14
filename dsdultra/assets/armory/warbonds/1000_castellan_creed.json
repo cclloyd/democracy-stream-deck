@@ -1,0 +1,23 @@
+{
+  "weapon_melta_gun": {
+    "id": "weapon_melta_gun",
+    "name": "40-K Meltagun",
+    "short_name": "Melta Gun",
+    "icon": "png/Castellan Creed/Melta Gun.png",
+    "cooldown": 410,
+    "max_cooldown": 389.5,
+    "summon_time": 7.75,
+    "max_summon_time": 4.75,
+    "type": "weapon",
+    "is_laser": true,
+    "code": [
+      "down",
+      "left",
+      "up",
+      "left",
+      "left",
+      "down"
+    ],
+    "max_ap": 7
+  }
+}
