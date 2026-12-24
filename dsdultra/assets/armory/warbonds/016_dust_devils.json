@@ -30,6 +30,7 @@
     "summon_time": 7.75,
     "max_summon_time": 4.75,
     "type": "weapon",
+    "is_detonator": true,
     "is_explosive": true,
     "code": [
       "down",

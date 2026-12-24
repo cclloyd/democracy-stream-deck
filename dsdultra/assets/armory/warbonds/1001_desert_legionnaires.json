@@ -1,0 +1,44 @@
+{
+  "weapon_stone_burner": {
+    "id": "weapon_stone_burner",
+    "name": "BOM-30 Stone Burner",
+    "short_name": "Stone Burner",
+    "icon": "png/Desert Legionnaires/Stone Burner.png",
+    "cooldown": 300,
+    "max_cooldown": 285,
+    "summon_time": 9.75,
+    "max_summon_time": 9.75,
+    "type": "weapon",
+    "is_explosive": true,
+    "is_detonator": true,
+    "code": [
+      "down",
+      "right",
+      "up",
+      "down",
+      "down"
+    ],
+    "max_ap": 10
+  },
+  "weapon_shield_piercer": {
+    "id": "weapon_shield_piercer",
+    "name": "DI-2 Shield Piercer",
+    "short_name": "Shield Piercer",
+    "icon": "png/Desert Legionnaires/Shield Piercer.png",
+    "cooldown": 480,
+    "max_cooldown": 410,
+    "summon_time": 7.75,
+    "max_summon_time": 4.75,
+    "type": "weapon",
+    "is_explosive": true,
+    "code": [
+      "down",
+      "up",
+      "left",
+      "right",
+      "down",
+      "up"
+    ],
+    "max_ap": 6
+  }
+}

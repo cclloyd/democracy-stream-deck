@@ -1,0 +1,43 @@
+{
+  "weapon_nova": {
+    "id": "weapon_nova",
+    "name": "LAS-44 Nova",
+    "short_name": "Nova",
+    "icon": "png/Scope of Authority/Nova.png",
+    "cooldown": 480,
+    "max_cooldown": 410,
+    "summon_time": 7.75,
+    "max_summon_time": 4.75,
+    "type": "weapon",
+    "is_laser": true,
+    "code": [
+      "down",
+      "left",
+      "right",
+      "down",
+      "down"
+    ],
+    "max_ap": 5
+  },
+  "weapon_apex": {
+    "id": "weapon_apex",
+    "name": "AMW-20 Apex",
+    "short_name": "Apex",
+    "icon": "png/Scope of Authority/Apex.png",
+    "cooldown": 480,
+    "max_cooldown": 410,
+    "summon_time": 7.75,
+    "max_summon_time": 4.75,
+    "type": "weapon",
+    "is_laser": true,
+    "code": [
+      "down",
+      "left",
+      "left",
+      "up",
+      "down",
+      "left"
+    ],
+    "max_ap": 5
+  }
+}
